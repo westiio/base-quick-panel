@@ -7,7 +7,7 @@ article{display:grid;grid-template-columns:clamp(225px,27%,360px) minmax(0,1fr);
 aside{min-width:0;background:#fbfcfc;padding:14px;border-right:1px solid #eef1f0;border-radius:10px 0 0 10px;display:flex;flex-direction:column;gap:7px}
 h2{margin:0;font-size:18px;line-height:1.32;overflow-wrap:anywhere}small{float:right;font-size:11px;color:#7e928f;font-weight:400;margin:3px 0 0 5px}p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}aside>p{color:#526c68;font-size:12px}.bio{height:0;flex:1;min-height:150px;overflow:auto;font-size:13px;line-height:1.75;padding-right:6px;scrollbar-width:thin}.bio b{display:block;color:#137562;margin:6px 0 3px}.bio p{margin-bottom:8px}
 section{padding:6px 14px 9px;min-width:0}.line{display:flex;gap:8px;padding:7px 0;align-items:flex-start}.line+.line{border-top:1px solid #f0f3f3}.line>span{color:#607672;min-width:54px;line-height:28px;font-size:12px}.line div{display:flex;gap:5px;flex-wrap:wrap}.line button{font-size:12px}.line input{width:160px;max-width:100%}
-button[aria-pressed=true]{background:#e0f5ed;color:#095e4b;border-color:#25826b;box-shadow:inset 0 0 0 1px #25826b;font-weight:600}em{color:#dc850d;font-style:normal}button.clear{border-style:dashed;color:#7a8a88}.blank{padding:28px;text-align:center;color:#607672}#more{display:block;margin:10px auto}
+em{color:#dc850d;font-style:normal}button.clear{border-style:dashed;color:#7a8a88}.blank{padding:28px;text-align:center;color:#607672}#more{display:block;margin:10px auto}
 @media(max-width:740px){article{display:block}aside{border:none;border-bottom:1px solid #eee;padding:10px 12px;gap:4px}.bio{flex:auto;height:auto;min-height:0;max-height:145px}.line{display:block;padding:5px 0}.line>span{display:block;line-height:23px}header{padding:7px;gap:5px}main{padding:0 4px}section{padding:4px 10px}.line button{padding:3px 7px}}
 
 @media(min-width:741px){.line button{padding:2px 7px;min-height:25px}.line{padding:5px 0;gap:6px}.line>span{line-height:25px}.line div{gap:4px}section{padding:5px 10px}header{padding:7px 12px}article{margin:7px 0}aside{padding:12px}main{padding:0 6px}button.clear{font-size:11px}}
@@ -22,8 +22,6 @@ body,header b,#state,.line>span,aside>p,.bio b,#details b,.blank,.cardtools butt
 body{background:#f5f6f7}.line>span,.bio b,#details b{font-weight:650}.line>span{font-size:13px;min-width:58px}
 .line{padding:6px 0}.line button,.cardtools button,.legacy button,header button{background:#f1f2f3;border:1px solid transparent;border-radius:12px;box-shadow:none;font-weight:450;padding:4px 10px;font-size:13px;min-height:28px}
 .line div,.legacy{gap:5px}.line button:hover:not(:disabled),.cardtools button:hover:not(:disabled),header button:hover:not(:disabled){background:#e8edea;border-color:#b8c7bf}
-button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled){color:#060606;background:#dcf4e4;border-color:#c3e9d1;box-shadow:none;font-weight:700}
-[data-key=l] button[aria-pressed=true],[data-key=l] button[aria-pressed=true]:hover:not(:disabled){color:#000!important;font-weight:800;box-shadow:none;border-color:transparent}
 [data-key=l] button[aria-pressed=false]{color:#323232!important;font-weight:400}
 .line button.clear{background:white;color:#333;border:1px dashed #caced1;font-size:12px}
 [data-key=j]{display:grid!important;grid-template-columns:1fr;min-width:0;max-width:100%;row-gap:6px!important}.identities{flex-wrap:nowrap!important;overflow-x:auto;min-width:0;scrollbar-width:thin}
@@ -32,6 +30,18 @@ button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled){color:#
 @media(max-width:900px){.line button{padding:4px 7px}.line{gap:5px}.line>span{min-width:52px}}
 @media(max-width:740px){.line button{min-height:33px}.identities{gap:3px!important}.identities button{font-size:12px;padding-inline:6px}.line>span{margin-bottom:3px}.cityEntry{max-width:100%}.line{min-width:0}.bio{max-height:230px}}
 @media(max-width:365px){.identities button{font-size:11px;padding-inline:4px}}
+/* Reserve the same space for the rim in both states, including on narrow screens. */
+.line button[aria-pressed],header button[aria-pressed],.legacy button[aria-pressed]{border-width:3px;padding:2px 8px}
+.legacy button[aria-pressed]{padding:0 6px}
+@media(max-width:900px){.line button[aria-pressed]{padding-inline:5px}}
+@media(max-width:740px){.identities button[aria-pressed]{padding-inline:4px}}
+@media(max-width:365px){.identities button[aria-pressed]{padding-inline:2px}}
+body button[aria-pressed=true],body button[aria-pressed=true]:hover:not(:disabled){
+  border:3px solid #111;background:#a6e8bc;color:#000;font-weight:850;
+  -webkit-text-stroke:.22px currentColor;box-shadow:none
+}
+[data-key=l] button[aria-pressed=true]{color:#000!important}
+button[aria-pressed=true] em{color:inherit}
 </style><body>
 <header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="back" disabled>撤销</button><button id="reload">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
 <div id="setup" hidden><strong id="ratio"></strong><div id="choices"></div></div>
