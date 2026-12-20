@@ -1,5 +1,5 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全员平铺标注</title>
-<style>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全员平铺标注</title>
+<style id="panel-style-7">
 *{box-sizing:border-box}body{margin:0;color:#1e3634;background:#f4f7f6;font:13px/1.55 system-ui,"PingFang SC",sans-serif}button,input{font:inherit;color:inherit;border:1px solid #dbe3e2;border-radius:6px;background:#fff;min-height:27px;padding:3px 9px;line-height:1.45}button{cursor:pointer;white-space:nowrap}button:hover:not(:disabled),input:focus{border-color:#168573;background:#f0faf6}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid #108b79;outline-offset:1px}
 header{display:flex;align-items:center;gap:7px;flex-wrap:wrap;background:white;padding:10px 14px;border-bottom:1px solid #dfe7e5}header input{flex:1 1 190px;min-width:110px;background:#f7f9f9;padding:6px 10px}header b{color:#136852;font-size:14px}#state{font-size:12px;color:#21725b;margin-left:auto}#state.warn,.warn{color:#ba4625}#commit{color:white;background:#096953}#count{font-variant-numeric:tabular-nums}
 body{height:100vh;display:flex;flex-direction:column}main{overflow:auto;flex:1;min-height:0;padding:0 10px 8px;overscroll-behavior:contain;scrollbar-gutter:stable}
@@ -37,15 +37,16 @@ body{background:#f5f6f7}.line>span,.bio b,#details b{font-weight:650}.line>span{
 @media(max-width:740px){.identities button[aria-pressed]{padding-inline:4px}}
 @media(max-width:365px){.identities button[aria-pressed]{padding-inline:2px}}
 body button[aria-pressed=true],body button[aria-pressed=true]:hover:not(:disabled){
-  border:3px solid #111;background:#a6e8bc;color:#000;font-weight:850;
+  border:3px solid #000;background:#a6e8bc;color:#000;font-weight:900;
   -webkit-text-stroke:.22px currentColor;box-shadow:none
 }
 [data-key=l] button[aria-pressed=true]{color:#000!important}
 button[aria-pressed=true] em{color:inherit}
+#reload::after{content:"v7";font:600 10px system-ui;margin-left:4px;color:#515b55;vertical-align:1px}
 </style><body>
-<header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="back" disabled>撤销</button><button id="reload">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
+<header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="back" disabled>撤销</button><button id="reload" aria-label="刷新" title="重新加载标注和样式">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
 <div id="setup" hidden><strong id="ratio"></strong><div id="choices"></div></div>
 <dialog id="confirm"><h2>从日常速标删除「<span id="person"></span>」？</h2><p>这条记录及其七项标注会从共享的日常速标表删除。人物池原卡保留。面板里的撤销按钮无法恢复此操作。</p><footer><button id="cancel" autofocus>取消</button><button id="remove">确认删除</button></footer></dialog>
 <dialog id="reader"><footer><button id="readerClose" autofocus>关闭</button></footer><div id="details"></div></dialog>
 <main aria-label="全员平铺标注"><div class="blank">正在读取日常速标…</div></main>
-<script src="../panel.js?v=5"></script></body></html>
+<script src="../panel.js?v=7"></script></body></html>
