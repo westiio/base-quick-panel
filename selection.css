@@ -1,13 +1,16 @@
-/* Reserve the same space for the rim in both states, including on narrow screens. */
-.line button[aria-pressed],header button[aria-pressed],.legacy button[aria-pressed]{border-width:3px;padding:2px 8px}
-.legacy button[aria-pressed]{padding:0 6px}
-@media(max-width:900px){.line button[aria-pressed]{padding-inline:5px}}
-@media(max-width:740px){.identities button[aria-pressed]{padding-inline:4px}}
-@media(max-width:365px){.identities button[aria-pressed]{padding-inline:2px}}
+/* Keep the same button dimensions in both states. */
+.line button[aria-pressed],header button[aria-pressed],.legacy button[aria-pressed]{border-width:2px;padding:3px 9px}
+.legacy button[aria-pressed]{padding:1px 7px}
+@media(max-width:900px){.line button[aria-pressed]{padding-inline:6px}}
+@media(max-width:740px){.identities button[aria-pressed]{padding-inline:5px}}
+@media(max-width:365px){.identities button[aria-pressed]{padding-inline:3px}}
 body button[aria-pressed=true],body button[aria-pressed=true]:hover:not(:disabled){
-  border:3px solid #000;background:#a6e8bc;color:#000;font-weight:900;
-  -webkit-text-stroke:.22px currentColor;box-shadow:none
+  border:2px solid #171717;background:#a6e8bc;color:#000;font-weight:650;
+  -webkit-text-stroke:0;box-shadow:none
 }
 [data-key=l] button[aria-pressed=true]{color:#000!important}
 button[aria-pressed=true] em{color:inherit}
-#reload::after{content:"v7";font:600 10px system-ui;margin-left:4px;color:#515b55;vertical-align:1px}
+/* Older panels can load the latest styles with the refresh button. */
+[data-key=s] > button:nth-child(5){display:none}
+#reload::after{content:"v8";font:600 10px system-ui;margin-left:4px;color:#515b55;vertical-align:1px}
+html:has(#panel-style-7):not(:has(#panel-style-8)) #reload::after{content:"v7"}
