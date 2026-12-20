@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全员平铺标注</title>
-<style id="panel-style-10">
+<style id="panel-style-11">
 *{box-sizing:border-box}body{margin:0;color:#1e3634;background:#f4f7f6;font:13px/1.55 system-ui,"PingFang SC",sans-serif}button,input{font:inherit;color:inherit;border:1px solid #dbe3e2;border-radius:6px;background:#fff;min-height:27px;padding:3px 9px;line-height:1.45}button{cursor:pointer;white-space:nowrap}button:hover:not(:disabled),input:focus{border-color:#168573;background:#f0faf6}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid #108b79;outline-offset:1px}
 header{display:flex;align-items:center;gap:7px;flex-wrap:wrap;background:white;padding:10px 14px;border-bottom:1px solid #dfe7e5}header input{flex:1 1 190px;min-width:110px;background:#f7f9f9;padding:6px 10px}header b{color:#136852;font-size:14px}#state{font-size:12px;color:#21725b;margin-left:auto}#state.warn,.warn{color:#ba4625}#commit{color:white;background:#096953}#count{font-variant-numeric:tabular-nums}
 body{height:100vh;display:flex;flex-direction:column}main{overflow:auto;flex:1;min-height:0;padding:0 10px 8px;overscroll-behavior:contain;scrollbar-gutter:stable}
@@ -51,10 +51,15 @@ button[aria-pressed]:active{filter:brightness(.94)}
 #state.warn{color:#ae3519}
 html:has(#panel-style-10) #reload::after{content:"v10"}
 #resume{white-space:nowrap}
+html:has(#panel-style-11) #reload::after{content:"v11"}
+body button[data-auto=true],body button[data-auto=true]:hover:not(:disabled){
+ background:#e6f7eb!important;color:#222!important;font-weight:400!important;
+ border-color:transparent!important;box-shadow:none!important;-webkit-text-stroke:0
+}
 </style><body>
 <header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="back" disabled>撤销</button><button id="reload" aria-label="刷新" title="重新加载标注和样式">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
 <div id="setup" hidden><strong id="ratio"></strong><div id="choices"></div></div>
 <dialog id="confirm"><h2>从日常速标删除「<span id="person"></span>」？</h2><p>这条记录及其七项标注会从共享的日常速标表删除。人物池原卡保留。面板里的撤销按钮无法恢复此操作。</p><footer><button id="cancel" autofocus>取消</button><button id="remove">确认删除</button></footer></dialog>
 <dialog id="reader"><footer><button id="readerClose" autofocus>关闭</button></footer><div id="details"></div></dialog>
 <main aria-label="全员平铺标注"><div class="blank">正在读取日常速标…</div></main>
-<script src="../panel.js?v=10"></script></body></html>
+<script src="../panel.js?v=11"></script></body></html>

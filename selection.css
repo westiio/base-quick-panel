@@ -19,3 +19,8 @@ button[aria-pressed]:active{filter:brightness(.94)}
 #state.warn{color:#ae3519}
 html:has(#panel-style-10) #reload::after{content:"v10"}
 #resume{white-space:nowrap}
+html:has(#panel-style-11) #reload::after{content:"v11"}
+body button[data-auto=true],body button[data-auto=true]:hover:not(:disabled){
+ background:#e6f7eb!important;color:#222!important;font-weight:400!important;
+ border-color:transparent!important;box-shadow:none!important;-webkit-text-stroke:0
+}
