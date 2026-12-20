@@ -38,3 +38,4 @@ section{padding:0 13px}
  .line{padding:9px 0}
  .line>span{border:0;line-height:21px;margin-bottom:6px;padding:0}
 }
+html:has(#panel-style-13) #reload::after{content:"v13"}
