@@ -17,3 +17,5 @@ html:has(#panel-style-7):not(:has(#panel-style-8)) #reload::after{content:"v7"}
 html:has(#panel-style-9) #reload::after{content:"v9"}
 button[aria-pressed]:active{filter:brightness(.94)}
 #state.warn{color:#ae3519}
+html:has(#panel-style-10) #reload::after{content:"v10"}
+#resume{white-space:nowrap}
