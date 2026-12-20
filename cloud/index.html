@@ -17,10 +17,25 @@ button[aria-pressed=true]{background:#e0f5ed;color:#095e4b;border-color:#25826b;
 dialog{border:1px solid #e3e8e6;color:inherit;max-width:min(92vw,420px);padding:22px;border-radius:14px;box-shadow:0 12px 60px #132a3133}dialog::backdrop{background:#14272355}dialog p{margin:10px 0 18px}dialog button{padding:6px 12px;margin-left:6px}footer{text-align:right}#reader{max-width:min(94vw,820px);width:100%;padding:14px}#details{max-height:72vh;overflow:auto;line-height:1.8;padding:0 12px;font-size:14px}#details b{color:#126952}#setup{padding:5px 12px}#ratio{color:#137562}#setup input{max-width:205px}
 @media(min-width:741px){article{grid-template-columns:clamp(235px,29%,425px) minmax(0,1fr)}.bio{min-height:190px}}
 @media(max-width:740px){.bio{max-height:210px}.line button{min-height:32px}}
-#choices{display:flex;gap:10px;flex-wrap:wrap}#choices button{margin-left:3px}#setup{max-height:125px;overflow:auto}</style><body>
+#choices{display:flex;gap:10px;flex-wrap:wrap}#choices button{margin-left:3px}#setup{max-height:125px;overflow:auto}
+body,header b,#state,.line>span,aside>p,.bio b,#details b,.blank,.cardtools button,button.clear,em,small,input,button,button[aria-pressed=true],.cardtools .delete{color:#111}
+body{background:#f5f6f7}.line>span,.bio b,#details b{font-weight:650}.line>span{font-size:13px;min-width:58px}
+.line{padding:6px 0}.line button,.cardtools button,.legacy button,header button{background:#f1f2f3;border:1px solid transparent;border-radius:12px;box-shadow:none;font-weight:450;padding:4px 10px;font-size:13px;min-height:28px}
+.line div,.legacy{gap:5px}.line button:hover:not(:disabled),.cardtools button:hover:not(:disabled),header button:hover:not(:disabled){background:#e8edea;border-color:#b8c7bf}
+button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled){color:#060606;background:#dcf4e4;border-color:#c3e9d1;box-shadow:none;font-weight:700}
+[data-key=l] button[aria-pressed=true],[data-key=l] button[aria-pressed=true]:hover:not(:disabled){color:#000!important;font-weight:800;box-shadow:none;border-color:transparent}
+[data-key=l] button[aria-pressed=false]{color:#323232!important;font-weight:400}
+.line button.clear{background:white;color:#333;border:1px dashed #caced1;font-size:12px}
+[data-key=j]{display:grid!important;grid-template-columns:1fr;min-width:0;max-width:100%;row-gap:6px!important}.identities{flex-wrap:nowrap!important;overflow-x:auto;min-width:0;scrollbar-width:thin}
+.legacy{display:flex;align-items:center;flex-wrap:wrap;font-size:12px}.legacy button{font-size:12px;padding:2px 8px;min-height:23px}
+.cityEntry{align-items:center}.line input{border-radius:10px;font-size:13px;min-height:29px}.cityEntry input{width:135px}.cardtools .delete:hover:not(:disabled){color:#7f1d1d;background:#fce8e6;border:1px solid #f6c8c3}
+@media(max-width:900px){.line button{padding:4px 7px}.line{gap:5px}.line>span{min-width:52px}}
+@media(max-width:740px){.line button{min-height:33px}.identities{gap:3px!important}.identities button{font-size:12px;padding-inline:6px}.line>span{margin-bottom:3px}.cityEntry{max-width:100%}.line{min-width:0}.bio{max-height:230px}}
+@media(max-width:365px){.identities button{font-size:11px;padding-inline:4px}}
+</style><body>
 <header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="back" disabled>撤销</button><button id="reload">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
 <div id="setup" hidden><strong id="ratio"></strong><div id="choices"></div></div>
 <dialog id="confirm"><h2>从日常速标删除「<span id="person"></span>」？</h2><p>这条记录及其七项标注会从共享的日常速标表删除。人物池原卡保留。面板里的撤销按钮无法恢复此操作。</p><footer><button id="cancel" autofocus>取消</button><button id="remove">确认删除</button></footer></dialog>
 <dialog id="reader"><footer><button id="readerClose" autofocus>关闭</button></footer><div id="details"></div></dialog>
 <main aria-label="全员平铺标注"><div class="blank">正在读取日常速标…</div></main>
-<script src="../panel.js?v=4"></script></body></html>
+<script src="../panel.js?v=5"></script></body></html>
