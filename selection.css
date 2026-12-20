@@ -47,3 +47,7 @@ html:has(#panel-style-15) #reload::after{content:"v15"}
 html:has(#panel-style-16) #reload::after{content:"v16"}
 .line .multiHint{float:none;display:block;color:#56645e;font-size:11px;line-height:1.3;font-weight:400}
 @media(max-width:740px){.line .multiHint{display:inline;margin-left:7px}}
+html:has(#panel-style-17) #reload::after{content:"v17"}
+.roleResult{display:inline-block;vertical-align:2px;background:#e6f7eb;color:#222;font:400 12px/18px system-ui,"PingFang SC",sans-serif;padding:2px 8px;border:2px solid transparent;border-radius:10px;margin-left:8px;white-space:nowrap}
+.roleResult[data-source=manual]{background:#a6e8bc;color:black;font-weight:650;border-color:#171717}
+.roleResult[data-source=prior]{background:#edf0f1;color:#414947}
