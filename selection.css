@@ -24,3 +24,17 @@ body button[data-auto=true],body button[data-auto=true]:hover:not(:disabled){
  background:#e6f7eb!important;color:#222!important;font-weight:400!important;
  border-color:transparent!important;box-shadow:none!important;-webkit-text-stroke:0
 }
+html:has(#panel-style-12) #reload::after{content:"v12"}
+article{border-color:#cbd3d1}
+section{padding:0 13px}
+.line{gap:12px;padding:9px 0}
+.line+.line{border-top:1.5px solid #c7cfcd}
+.line>span{box-sizing:border-box;flex:none;min-width:73px;padding-right:11px;line-height:28px;border-right:2px solid #d5ddda}
+.line>div{min-width:0;flex:1}
+@media(min-width:741px){aside{border-right:1.5px solid #c7cfcd}}
+@media(max-width:740px){
+ section{padding:0 10px}
+ aside{border-bottom:2px solid #c7cfcd}
+ .line{padding:9px 0}
+ .line>span{border:0;line-height:21px;margin-bottom:6px;padding:0}
+}
