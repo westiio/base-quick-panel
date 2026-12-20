@@ -14,3 +14,6 @@ button[aria-pressed=true] em{color:inherit}
 [data-key=s] > button:nth-child(5){display:none}
 #reload::after{content:"v8";font:600 10px system-ui;margin-left:4px;color:#515b55;vertical-align:1px}
 html:has(#panel-style-7):not(:has(#panel-style-8)) #reload::after{content:"v7"}
+html:has(#panel-style-9) #reload::after{content:"v9"}
+button[aria-pressed]:active{filter:brightness(.94)}
+#state.warn{color:#ae3519}
