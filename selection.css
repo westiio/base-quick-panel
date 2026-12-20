@@ -39,3 +39,7 @@ section{padding:0 13px}
  .line>span{border:0;line-height:21px;margin-bottom:6px;padding:0}
 }
 html:has(#panel-style-13) #reload::after{content:"v13"}
+html:has(#panel-style-14) #reload::after{content:"v14"}
+[data-key=d]:has(.directions){display:grid;grid-template-columns:minmax(0,1fr);row-gap:6px;min-width:0}
+.line .directions{display:flex;flex-wrap:wrap;gap:5px}
+@media(max-width:740px){.directions button[aria-pressed]{padding-inline:6px}}
