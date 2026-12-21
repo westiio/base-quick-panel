@@ -95,5 +95,5 @@ html:has(#panel-style-25) #reload::after{content:"v25"}
 html:has(#panel-style-24):not(:has(#reload[data-build])) #reload::after{content:"v24 · 请重新打开飞书页面"}
 #state.progress,#state.warn{position:fixed;bottom:10px;right:12px;z-index:95;max-width:calc(100vw - 24px);padding:4px 10px;border-radius:10px;background:#f2f5f4;pointer-events:none}
 #state.warn{background:#fff1e2}
-html:has(#panel-style-26) article{content-visibility:visible}
-html:has(#panel-style-26) #resume[hidden]{display:inline-block!important;visibility:hidden;pointer-events:none}
+html:has(#panel-style-27) article{content-visibility:visible}
+html:has(#panel-style-27) #resume[hidden]{display:inline-block!important;visibility:hidden;pointer-events:none}

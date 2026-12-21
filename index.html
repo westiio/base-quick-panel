@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全员平铺标注</title>
-<style id="panel-style-26">
+<style id="panel-style-27">
 *{box-sizing:border-box}body{margin:0;color:#1e3634;background:#f4f7f6;font:13px/1.55 system-ui,"PingFang SC",sans-serif}button,input{font:inherit;color:inherit;border:1px solid #dbe3e2;border-radius:6px;background:#fff;min-height:27px;padding:3px 9px;line-height:1.45}button{cursor:pointer;white-space:nowrap}button:hover:not(:disabled),input:focus{border-color:#168573;background:#f0faf6}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid #108b79;outline-offset:1px}
 header{display:flex;align-items:center;gap:7px;flex-wrap:wrap;background:white;padding:10px 14px;border-bottom:1px solid #dfe7e5}header input{flex:1 1 190px;min-width:110px;background:#f7f9f9;padding:6px 10px}header b{color:#136852;font-size:14px}#state{font-size:12px;color:#21725b;margin-left:auto}#state.warn,.warn{color:#ba4625}#commit{color:white;background:#096953}#count{font-variant-numeric:tabular-nums}
 body{height:100vh;display:flex;flex-direction:column}main{overflow:auto;flex:1;min-height:0;padding:0 10px 8px;overscroll-behavior:contain;scrollbar-gutter:stable}
@@ -127,11 +127,11 @@ html:has(#panel-style-25) #reload::after{content:"v25"}
 html:has(#panel-style-24):not(:has(#reload[data-build])) #reload::after{content:"v24 · 请重新打开飞书页面"}
 #state.progress,#state.warn{position:fixed;bottom:10px;right:12px;z-index:95;max-width:calc(100vw - 24px);padding:4px 10px;border-radius:10px;background:#f2f5f4;pointer-events:none}
 #state.warn{background:#fff1e2}
-html:has(#panel-style-26) article{content-visibility:visible}
-html:has(#panel-style-26) #resume[hidden]{display:inline-block!important;visibility:hidden;pointer-events:none}
+html:has(#panel-style-27) article{content-visibility:visible}
+html:has(#panel-style-27) #resume[hidden]{display:inline-block!important;visibility:hidden;pointer-events:none}
 </style><body>
 <header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="reload" aria-label="刷新" title="重新加载标注和样式">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
 <button id="back" hidden disabled></button>
 <div id="setup" hidden><strong id="ratio"></strong><div id="choices"></div></div>
 <main aria-label="全员平铺标注"><div class="blank">正在读取日常速标…</div></main>
-<script src="boot.js?v=26" data-build="26"></script></body></html>
+<script src="boot.js?v=27" data-build="27"></script></body></html>
