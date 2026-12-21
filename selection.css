@@ -55,4 +55,5 @@ html:has(#panel-style-18) #reload::after{content:"v18"}
 .removals{position:fixed;z-index:99;right:14px;bottom:12px;max-width:calc(100vw - 28px);max-height:40vh;overflow:auto;display:grid;gap:6px}
 .removed{display:flex;align-items:center;gap:12px;background:#1c2825;color:white;padding:9px 12px;border-radius:11px;font-size:13px}
 .removed span{overflow-wrap:anywhere;flex:1}
-.removed button{background:#ccf5de;color:#11281b;font-size:13px;white-space:nowrap;padding:5px 10px;border-radius:7px}
+html:has(#panel-style-19) #reload::after{content:"v19"}
+.removals{pointer-events:none}
