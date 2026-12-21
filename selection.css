@@ -74,3 +74,5 @@ html:has(#panel-style-21) #reload::after{content:"v21"}
 html:has(#panel-style-22) #reload::after{content:"v22"}
 #chatPending{white-space:nowrap;font-variant-numeric:tabular-nums}
 #chatPending[hidden]{display:none}
+
+html:has(#panel-style-23) #reload::after{content:"v23"}
