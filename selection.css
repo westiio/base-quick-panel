@@ -88,3 +88,5 @@ html:has(#panel-style-24) #reload::after{content:"v24"}
 #editReview>div{border-top:1px solid #ccd5d0;padding:14px 0;overflow-wrap:anywhere}
 #editReview p{margin:6px 0}
 #editReview button{margin:5px 8px 0 0}
+
+html:has(#panel-style-25) #reload::after{content:"v25"}
