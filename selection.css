@@ -77,3 +77,14 @@ html:has(#panel-style-22) #reload::after{content:"v22"}
 
 .line [data-key=s] > button[data-value="-2"]{display:inline-block!important}
 html:has(#panel-style-23) #reload::after{content:"v23"}
+
+html:has(#panel-style-24) #reload::after{content:"v24"}
+#receipts{color:#853b0c;background:#ffefd7;white-space:nowrap}
+#receipts[hidden]{display:none}
+#editReview{color:#161919;width:min(460px,90vw);max-height:80vh;overflow:auto;border:1px solid #ced9d2;border-radius:14px;padding:18px}
+#editReview::backdrop{background:#0e21184a}
+#editReview>button{float:right}
+#editReview h3{margin:3px 0 16px}
+#editReview>div{border-top:1px solid #ccd5d0;padding:14px 0;overflow-wrap:anywhere}
+#editReview p{margin:6px 0}
+#editReview button{margin:5px 8px 0 0}
