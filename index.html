@@ -1,10 +1,10 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全员平铺标注</title>
-<style id="panel-style-19">
+<style id="panel-style-20">
 *{box-sizing:border-box}body{margin:0;color:#1e3634;background:#f4f7f6;font:13px/1.55 system-ui,"PingFang SC",sans-serif}button,input{font:inherit;color:inherit;border:1px solid #dbe3e2;border-radius:6px;background:#fff;min-height:27px;padding:3px 9px;line-height:1.45}button{cursor:pointer;white-space:nowrap}button:hover:not(:disabled),input:focus{border-color:#168573;background:#f0faf6}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid #108b79;outline-offset:1px}
 header{display:flex;align-items:center;gap:7px;flex-wrap:wrap;background:white;padding:10px 14px;border-bottom:1px solid #dfe7e5}header input{flex:1 1 190px;min-width:110px;background:#f7f9f9;padding:6px 10px}header b{color:#136852;font-size:14px}#state{font-size:12px;color:#21725b;margin-left:auto}#state.warn,.warn{color:#ba4625}#commit{color:white;background:#096953}#count{font-variant-numeric:tabular-nums}
 body{height:100vh;display:flex;flex-direction:column}main{overflow:auto;flex:1;min-height:0;padding:0 10px 8px;overscroll-behavior:contain;scrollbar-gutter:stable}
 article{display:grid;grid-template-columns:clamp(225px,27%,360px) minmax(0,1fr);margin:10px 0;background:white;border:1px solid #dfe6e5;border-radius:10px;content-visibility:auto;contain-intrinsic-size:auto 440px}
-aside{min-width:0;background:#fbfcfc;padding:14px;border-right:1px solid #eef1f0;border-radius:10px 0 0 10px;display:flex;flex-direction:column;gap:7px}
+aside{min-width:0;background:#fbfcfc;padding:14px;border-radius:10px 0 0 10px;display:flex;flex-direction:column;gap:7px}
 h2{margin:0;font-size:18px;line-height:1.32;overflow-wrap:anywhere}small{float:right;font-size:11px;color:#7e928f;font-weight:400;margin:3px 0 0 5px}p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}aside>p{color:#526c68;font-size:12px}.bio{height:0;flex:1;min-height:150px;overflow:auto;font-size:13px;line-height:1.75;padding-right:6px;scrollbar-width:thin}.bio b{display:block;color:#137562;margin:6px 0 3px}.bio p{margin-bottom:8px}
 section{padding:6px 14px 9px;min-width:0}.line{display:flex;gap:8px;padding:7px 0;align-items:flex-start}.line+.line{border-top:1px solid #f0f3f3}.line>span{color:#607672;min-width:54px;line-height:28px;font-size:12px}.line div{display:flex;gap:5px;flex-wrap:wrap}.line button{font-size:12px}.line input{width:160px;max-width:100%}
 em{color:#dc850d;font-style:normal}button.clear{border-style:dashed;color:#7a8a88}.blank{padding:28px;text-align:center;color:#607672}#more{display:block;margin:10px auto}
@@ -14,12 +14,12 @@ em{color:#dc850d;font-style:normal}button.clear{border-style:dashed;color:#7a8a8
 @media(min-width:741px){aside{min-height:0;overflow:hidden}.bio{contain:size;min-height:0;flex:1 1 0px;overflow-y:auto}article{grid-template-rows:auto;contain-intrinsic-size:auto 394px}}
 
 [hidden]{display:none!important}.cardtools{display:flex;gap:8px;align-items:center}.cardtools button{font-size:12px;padding:2px 8px;min-height:24px;color:#086957}.cardtools .delete{color:#a4453c;margin-left:auto;background:transparent;border-color:#eedbd9}.cardtools .delete:hover,#remove{color:white;background:#b4352e;border-color:#b4352e}
-dialog{border:1px solid #e3e8e6;color:inherit;max-width:min(92vw,420px);padding:22px;border-radius:14px;box-shadow:0 12px 60px #132a3133}dialog::backdrop{background:#14272355}dialog p{margin:10px 0 18px}dialog button{padding:6px 12px;margin-left:6px}footer{text-align:right}#reader{max-width:min(94vw,820px);width:100%;padding:14px}#details{max-height:72vh;overflow:auto;line-height:1.8;padding:0 12px;font-size:14px}#details b{color:#126952}#setup{padding:5px 12px}#ratio{color:#137562}#setup input{max-width:205px}
+#setup{padding:5px 12px}#ratio{color:#137562}#setup input{max-width:205px}
 @media(min-width:741px){article{grid-template-columns:clamp(235px,29%,425px) minmax(0,1fr)}.bio{min-height:190px}}
 @media(max-width:740px){.bio{max-height:210px}.line button{min-height:32px}}
 #choices{display:flex;gap:10px;flex-wrap:wrap}#choices button{margin-left:3px}#setup{max-height:125px;overflow:auto}
-body,header b,#state,.line>span,aside>p,.bio b,#details b,.blank,.cardtools button,button.clear,em,small,input,button,button[aria-pressed=true],.cardtools .delete{color:#111}
-body{background:#f5f6f7}.line>span,.bio b,#details b{font-weight:650}.line>span{font-size:13px;min-width:58px}
+body,header b,#state,.line>span,aside>p,.bio b,.blank,.cardtools button,button.clear,em,small,input,button,button[aria-pressed=true],.cardtools .delete{color:#111}
+body{background:#f5f6f7}.line>span,.bio b{font-weight:650}.line>span{font-size:13px;min-width:58px}
 .line{padding:6px 0}.line button,.cardtools button,.legacy button,header button{background:#f1f2f3;border:1px solid transparent;border-radius:12px;box-shadow:none;font-weight:450;padding:4px 10px;font-size:13px;min-height:28px}
 .line div,.legacy{gap:5px}.line button:hover:not(:disabled),.cardtools button:hover:not(:disabled),header button:hover:not(:disabled){background:#e8edea;border-color:#b8c7bf}
 [data-key=l] button[aria-pressed=false]{color:#323232!important;font-weight:400}
@@ -61,9 +61,9 @@ article{border-color:#cbd3d1}
 section{padding:0 13px}
 .line{gap:12px;padding:9px 0}
 .line+.line{border-top:1.5px solid #c7cfcd}
-.line>span{box-sizing:border-box;flex:none;min-width:73px;padding-right:11px;line-height:28px;border-right:2px solid #d5ddda}
+.line>span{box-sizing:border-box;flex:none;min-width:64px;padding-right:0;line-height:28px;border-right:0}
 .line>div{min-width:0;flex:1}
-@media(min-width:741px){aside{border-right:1.5px solid #c7cfcd}}
+@media(min-width:741px){aside{border-right:0}}
 @media(max-width:740px){
  section{padding:0 10px}
  aside{border-bottom:2px solid #c7cfcd}
@@ -89,9 +89,16 @@ html:has(#panel-style-18) #reload::after{content:"v18"}
 .removed span{overflow-wrap:anywhere;flex:1}
 html:has(#panel-style-19) #reload::after{content:"v19"}
 .removals{pointer-events:none}
+
+html:has(#panel-style-20) #reload::after{content:"v20"}
+.cardtools h2{flex:1;min-width:0}
+.cardtools .delete{flex:none}
+#back,.legacy,.cardtools button:not(.delete){display:none!important}
+#state:not(.warn):not(.progress){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+#state:empty{display:none}
 </style><body>
-<header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="back" disabled>撤销</button><button id="reload" aria-label="刷新" title="重新加载标注和样式">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
+<header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="reload" aria-label="刷新" title="重新加载标注和样式">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
+<button id="back" hidden disabled></button>
 <div id="setup" hidden><strong id="ratio"></strong><div id="choices"></div></div>
-<dialog id="reader"><footer><button id="readerClose" autofocus>关闭</button></footer><div id="details"></div></dialog>
 <main aria-label="全员平铺标注"><div class="blank">正在读取日常速标…</div></main>
-<script src="panel.js?v=19"></script></body></html>
+<script src="panel.js?v=20"></script></body></html>

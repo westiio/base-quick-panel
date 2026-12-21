@@ -29,9 +29,9 @@ article{border-color:#cbd3d1}
 section{padding:0 13px}
 .line{gap:12px;padding:9px 0}
 .line+.line{border-top:1.5px solid #c7cfcd}
-.line>span{box-sizing:border-box;flex:none;min-width:73px;padding-right:11px;line-height:28px;border-right:2px solid #d5ddda}
+.line>span{box-sizing:border-box;flex:none;min-width:64px;padding-right:0;line-height:28px;border-right:0}
 .line>div{min-width:0;flex:1}
-@media(min-width:741px){aside{border-right:1.5px solid #c7cfcd}}
+@media(min-width:741px){aside{border-right:0}}
 @media(max-width:740px){
  section{padding:0 10px}
  aside{border-bottom:2px solid #c7cfcd}
@@ -57,3 +57,10 @@ html:has(#panel-style-18) #reload::after{content:"v18"}
 .removed span{overflow-wrap:anywhere;flex:1}
 html:has(#panel-style-19) #reload::after{content:"v19"}
 .removals{pointer-events:none}
+
+html:has(#panel-style-20) #reload::after{content:"v20"}
+.cardtools h2{flex:1;min-width:0}
+.cardtools .delete{flex:none}
+#back,.legacy,.cardtools button:not(.delete){display:none!important}
+#state:not(.warn):not(.progress){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+#state:empty{display:none}
