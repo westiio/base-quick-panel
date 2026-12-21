@@ -70,3 +70,7 @@ html:has(#panel-style-21) #reload::after{content:"v21"}
 .directionEntry{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-width:0}
 .directionEntry input{width:145px;max-width:100%;min-width:0}
 .line .directions button{max-width:100%;overflow-wrap:anywhere;white-space:normal}
+
+html:has(#panel-style-22) #reload::after{content:"v22"}
+#chatPending{white-space:nowrap;font-variant-numeric:tabular-nums}
+#chatPending[hidden]{display:none}
