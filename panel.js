@@ -1421,7 +1421,7 @@ body button[aria-pressed=true],body button[aria-pressed=true]:hover:not(:disable
 [data-key=l] button[aria-pressed=true]{color:#000!important}
 button[aria-pressed=true] em{color:inherit}
 /* Older panels can load the latest styles with the refresh button. */
-[data-key=s] > button:nth-child(5){display:none}
+[data-key=s] > button[data-value="-1"]{display:none}
 #reload::after{content:"v8";font:600 10px system-ui;margin-left:4px;color:#515b55;vertical-align:1px}
 html:has(#panel-style-7):not(:has(#panel-style-8)) #reload::after{content:"v7"}
 html:has(#panel-style-9) #reload::after{content:"v9"}
@@ -1485,6 +1485,7 @@ html:has(#panel-style-22) #reload::after{content:"v22"}
 #chatPending{white-space:nowrap;font-variant-numeric:tabular-nums}
 #chatPending[hidden]{display:none}
 
+.line [data-key=s] > button[data-value="-2"]{display:inline-block!important}
 html:has(#panel-style-23) #reload::after{content:"v23"}
 `,document.head.append(e)}var BA,Ad;function Bce(){if(iP)return;let e=document.createElement("link");e.rel="stylesheet";let t=document.querySelector('script[src*="panel.js"]').getAttribute("src");e.href=t.replace(/panel[.]js.*$/,"selection.css?t="+Date.now()),e.referrerPolicy="no-referrer",Ad?.remove(),Ad=e,e.onload=()=>{if(Ad!==e){e.remove();return}BA?.remove(),BA=e,Ad=null},e.onerror=()=>{e.remove(),Ad===e&&(Ad=null)},document.head.append(e)}dn("reload").onclick=()=>(Bce(),_ce());_r&&(dn("setup").hidden=!1,dn("commit").hidden=!1,dn("commit").onclick=async()=>{if(!Js&&zu){tn("\u8BF7\u7B49\u8D44\u6599\u8BFB\u53D6\u5B8C\u6210",!0);return}dn("commit").disabled=!0;try{let e=ho.state==="Config"?(await ho.getConfig())?.customConfig:{};if(await ho.saveConfig({dataConditions:[{tableId:mo,dataRange:{type:"ALL"},series:"COUNTA"}],customConfig:{...e,version:4,target:mo,overrides:nc}})===!1)throw Error("save")}catch{tn("\u672A\u80FD\u6DFB\u52A0\uFF0C\u8BF7\u91CD\u8BD5",!0),dn("commit").disabled=!1}});window.parent!==window?rP():(document.querySelector("header").hidden=!0,Rr.replaceChildren(xn("div","\u8BF7\u5728\u98DE\u4E66\u591A\u7EF4\u8868\u683C\u7684\u300C\u5168\u5458\u5E73\u94FA\u6807\u6CE8\u300D\u4EEA\u8868\u76D8\u5185\u4F7F\u7528\u3002\u6B64\u5904\u4E0D\u5C55\u793A\u8054\u7CFB\u4EBA\u3002","blank")));})();
 /*! Bundled license information:

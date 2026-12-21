@@ -43,7 +43,7 @@ body button[aria-pressed=true],body button[aria-pressed=true]:hover:not(:disable
 [data-key=l] button[aria-pressed=true]{color:#000!important}
 button[aria-pressed=true] em{color:inherit}
 /* Older panels can load the latest styles with the refresh button. */
-[data-key=s] > button:nth-child(5){display:none}
+[data-key=s] > button[data-value="-1"]{display:none}
 #reload::after{content:"v8";font:600 10px system-ui;margin-left:4px;color:#515b55;vertical-align:1px}
 html:has(#panel-style-7):not(:has(#panel-style-8)) #reload::after{content:"v7"}
 html:has(#panel-style-9) #reload::after{content:"v9"}
@@ -107,6 +107,7 @@ html:has(#panel-style-22) #reload::after{content:"v22"}
 #chatPending{white-space:nowrap;font-variant-numeric:tabular-nums}
 #chatPending[hidden]{display:none}
 
+.line [data-key=s] > button[data-value="-2"]{display:inline-block!important}
 html:has(#panel-style-23) #reload::after{content:"v23"}
 </style><body>
 <header><b id="count">全员标注</b><input id="find" type="search" aria-label="搜索人物" placeholder="搜索姓名、机构、标签、城市或共友"><button id="only" aria-pressed="false">未标星</button><button id="sort" title="按聊天意愿重新排列">星级优先 ↓</button><button id="reload" aria-label="刷新" title="重新加载标注和样式">刷新</button><span role="status" id="state">连接飞书中…</span><button id="commit" hidden>添加到仪表盘</button></header>
