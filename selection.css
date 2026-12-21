@@ -64,3 +64,9 @@ html:has(#panel-style-20) #reload::after{content:"v20"}
 #back,.legacy,.cardtools button:not(.delete){display:none!important}
 #state:not(.warn):not(.progress){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
 #state:empty{display:none}
+
+html:has(#panel-style-21) #reload::after{content:"v21"}
+#unknown{white-space:nowrap}
+.directionEntry{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-width:0}
+.directionEntry input{width:145px;max-width:100%;min-width:0}
+.line .directions button{max-width:100%;overflow-wrap:anywhere;white-space:normal}
